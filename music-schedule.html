@@ -1,0 +1,535 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 Live Music Schedule | Stone Arch Bridge Festival</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+
+    <style>
+        /* MUSIC SCHEDULE PAGE */
+
+        .music-page-heading {
+            background-color: #ffd18b;
+            padding: 20px 3.5%;
+            margin: 0;
+            font-size: 32px;
+            font-weight: bold;
+            color: #000;
+        }
+
+        .music-schedule-layout {
+            width: 91%;
+            max-width: 1200px;
+            margin: 38px auto 45px;
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            column-gap: 65px;
+            align-items: start;
+        }
+
+        .music-schedule-left {
+            min-width: 0;
+        }
+
+        .cities-logo {
+            display: block;
+            width: 235px;
+            max-width: 80%;
+            height: auto;
+            object-fit: contain;
+            margin: 0 0 22px;
+        }
+
+        .schedule-day {
+            margin-bottom: 29px;
+        }
+
+        .schedule-day h2 {
+            font-size: 22px;
+            font-weight: bold;
+            margin: 0 0 5px;
+        }
+
+        .stage-section {
+            margin-bottom: 19px;
+        }
+
+        .stage-section h3 {
+            font-size: 17px;
+            font-weight: bold;
+            margin: 0 0 2px;
+        }
+
+        .stage-location {
+            font-size: 12px;
+            margin: 0 0 10px;
+        }
+
+        .schedule-list {
+            width: 100%;
+        }
+
+        .schedule-row {
+            display: grid;
+            grid-template-columns: 105px 1fr;
+            gap: 12px;
+            font-size: 14px;
+            line-height: 1.35;
+            padding: 2px 0;
+        }
+
+        .schedule-time {
+            white-space: nowrap;
+        }
+
+        .schedule-artist {
+            font-weight: normal;
+        }
+
+        .music-locations {
+            margin-top: 25px;
+        }
+
+        .music-locations h2 {
+            font-size: 21px;
+            margin: 0 0 8px;
+        }
+
+        .music-locations p {
+            font-size: 13px;
+            line-height: 1.45;
+            margin: 0 0 9px;
+        }
+
+        .music-map-link {
+            display: inline-block;
+            margin-top: 3px;
+            color: #000;
+            font-size: 13px;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .music-map-link:hover {
+            color: #0587bc;
+        }
+
+.music-performer-images {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+}
+
+.music-performer-images img {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    object-position: center;
+}
+
+.music-performer-images img.baldo-logo {
+    object-fit: contain;
+    background-color: white;
+}
+.music-performer-images {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+}
+
+
+
+        @media (max-width: 750px) {
+            .music-page-heading {
+                font-size: 25px;
+                padding: 17px 5%;
+            }
+
+            .music-schedule-layout {
+                width: 88%;
+                grid-template-columns: 1fr;
+                gap: 30px;
+                margin-top: 28px;
+            }
+
+.music-performer-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+            }
+
+            .music-performer-images img {
+                height: 125px;
+            }
+
+            .cities-logo {
+                width: 200px;
+            }
+        }
+/* SPACE BETWEEN PERFORMER PHOTOS */
+.music-performer-images {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+}
+        @media (max-width: 450px) {
+            .music-performer-images {
+                grid-template-columns: 1fr;
+            }
+
+            .music-performer-images img {
+                max-width: 100%;
+                height: auto;
+                max-height: 190px;
+            }
+
+            .schedule-row {
+                grid-template-columns: 85px 1fr;
+                gap: 8px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="logo">
+    <a href="index.html">
+        <img src="images/Stone-Arch-Bridge-Festival-2027-June-19-20-Header-logo.png"
+             alt="Stone Arch Bridge Festival">
+    </a>
+</header>
+
+<nav class="navigation">
+    <div class="nav-item">
+        <a href="#">Experience <span class="arrow"></span></a>
+        <div class="dropdown">
+            <a href="music-schedule.html">Live Music Schedule</a>
+            <a href="art-in-action.html">Art in Action</a>
+            <a href="volunteer.html">Volunteer</a>
+            <a href="media-information.html">Media Information</a>
+            <a href="poster-artist.html">2026 Poster Artist</a>
+        </div>
+    </div>
+
+    <div class="nav-item">
+        <a href="#">General Info <span class="arrow"></span></a>
+        <div class="dropdown">
+            <a href="festival-map.html">Festival Map</a>
+            <a href="festival-location.html">Festival Location</a>
+            <a href="festival-sponsors.html">Festival Sponsors</a>
+            <a href="charitable-partners.html">Charitable Partners</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="nav-item">
+        <a href="https://loringparkartfestival.com/">Loring Park Art Festival</a>
+    </div>
+</nav>
+
+<main class="music-page">
+
+    <h1 class="music-page-heading">2026 Live Music Schedule</h1>
+
+    <div class="music-schedule-layout">
+
+        <div class="music-schedule-left">
+
+            <img class="cities-logo"
+                 src="images/Stone-Arch-Bridge-Festival-Sponsor-Cities-97-FM-logo-450w.png"
+                 alt="Cities 97.1">
+
+            <!-- SATURDAY -->
+
+            <section class="schedule-day">
+
+                <h2>Saturday, June 20</h2>
+
+                <div class="stage-section">
+                    <h3>Stone Arch Bridge Stage</h3>
+                    <p class="stage-location">(Near the Stone Arch Bridge)</p>
+
+                    <div class="schedule-list">
+                        <div class="schedule-row">
+                            <span class="schedule-time">11:00 am</span>
+                            <span class="schedule-artist">Sonic Dream</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">12:00 pm</span>
+                            <span class="schedule-artist">Tarli &amp; The Tribe</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">1:00 pm</span>
+                            <span class="schedule-artist">Graydon Francis</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">2:00 pm</span>
+                            <span class="schedule-artist">Andra Suchy</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">3:00 pm</span>
+                            <span class="schedule-artist">Lost Island Society</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">4:00 pm</span>
+                            <span class="schedule-artist">Red Eye Ruby</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">5:00 pm</span>
+                            <span class="schedule-artist">Unattractive Giant Monster</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">6:00 pm</span>
+                            <span class="schedule-artist">The Japhies</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stage-section">
+                    <h3>Cities 97.1 Stage</h3>
+                    <p class="stage-location">(Near the Hennepin Ave Bridge)</p>
+
+                    <div class="schedule-list">
+                        <div class="schedule-row">
+                            <span class="schedule-time">11:00 am</span>
+                            <span class="schedule-artist">MJGD</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">12:00 pm</span>
+                            <span class="schedule-artist">St. Anthony Mann</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">1:00 pm</span>
+                            <span class="schedule-artist">Witness Trips</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">2:00 pm</span>
+                            <span class="schedule-artist">Death Valley Yacht Club</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">3:00 pm</span>
+                            <span class="schedule-artist">Matt Jennings</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">4:00 pm</span>
+                            <span class="schedule-artist">J-Mo on the Beat</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">5:00 pm</span>
+                            <span class="schedule-artist">Burning Blue Rain</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">6:00 pm</span>
+                            <span class="schedule-artist">DJ Where's Baldo</span>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- SUNDAY -->
+
+            <section class="schedule-day">
+
+                <h2>Sunday, June 21</h2>
+
+                <div class="stage-section">
+                    <h3>Stone Arch Bridge Stage</h3>
+                    <p class="stage-location">(Near the Stone Arch Bridge)</p>
+
+                    <div class="schedule-list">
+                        <div class="schedule-row">
+                            <span class="schedule-time">11:00 am</span>
+                            <span class="schedule-artist">Sawyer's Rain</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">12:00 pm</span>
+                            <span class="schedule-artist">Porcupine</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">1:00 pm</span>
+                            <span class="schedule-artist">The Gated Community</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">2:00 pm</span>
+                            <span class="schedule-artist">Ghost Kitchen</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">3:00 pm</span>
+                            <span class="schedule-artist">Time Room</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">4:00 pm</span>
+                            <span class="schedule-artist">The Envies</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stage-section">
+                    <h3>Cities 97.1 Stage</h3>
+                    <p class="stage-location">(Near the Hennepin Ave Bridge)</p>
+
+                    <div class="schedule-list">
+                        <div class="schedule-row">
+                            <span class="schedule-time">11:00 am</span>
+                            <span class="schedule-artist">Tori Evans</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">12:00 pm</span>
+                            <span class="schedule-artist">Sadie Maguire</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">1:00 pm</span>
+                            <span class="schedule-artist">Nina Luna</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">2:00 pm</span>
+                            <span class="schedule-artist">Ken Valdez</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">3:00 pm</span>
+                            <span class="schedule-artist">Dan Israel</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="schedule-time">4:00 pm</span>
+                            <span class="schedule-artist">Threads Electric</span>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- LOCATIONS -->
+
+            <section class="music-locations">
+                <h2>Locations:</h2>
+
+                <p>
+                    Cities 97.1 Stage is located just north of the Hennepin Ave.
+                    Bridge along the Mississippi River.
+                </p>
+
+                <p>
+                    Stone Arch Bridge Stage is located just south of the Stone
+                    Arch Bridge next to the food court in the parking lot of
+                    Mill Ruins Park.
+                </p>
+
+                <a class="music-map-link" href="festival-map.html">
+                    SEE THE FESTIVAL MAP
+                </a>
+            </section>
+
+        </div>
+
+        <!-- PERFORMER IMAGES -->
+
+        <aside class="music-performer-images">
+
+            <img src="images/Stone-Arch-Bridge-Festival-2026-Tarli-and-the-Tribe.jpg"
+                 alt="Tarli and the Tribe">
+
+            <img src="images/Stone-Arch-Bridge-Festival-2026-Andra-Suchy.jpg"
+                 alt="Andra Suchy">
+
+            <img class="baldo-logo"
+                 src="images/Stone-Arch-Bridge-Festival-2026-Wheres-Baldo.jpg"
+                 alt="Where's Baldo">
+
+            <img src="images/Stone-Arch-Bridge-Festival-2026-Ghost-Kitchen.jpg"
+                 alt="Ghost Kitchen">
+
+            <img src="images/Stone-Arch-Bridge-Festival-2026-The-Envies.jpg"
+                 alt="The Envies">
+
+            <img src="images/Stone-Arch-Bridge-Festival-2026-Nina-Luna.jpg"
+                 alt="Nina Luna">
+
+        </aside>
+
+    </div>
+
+</main>
+
+<footer class="site-footer">
+
+    <section class="social">
+        <h2>Follow Us on Social Media!</h2>
+
+        <div class="social-icons">
+            <a href="https://www.facebook.com/stonearchbridgefestival/"
+               class="facebook" target="_blank" aria-label="Facebook">f</a>
+
+            <a href="https://www.youtube.com/results?search_query=Stone+Arch+Bridge+Festival"
+               class="youtube" target="_blank" aria-label="YouTube">
+                <span class="play-button">▶</span>
+            </a>
+
+            <a href="https://www.instagram.com/stonearch_fest/"
+               class="instagram" target="_blank" aria-label="Instagram">
+                <span class="camera-circle"></span>
+                <span class="camera-dot"></span>
+            </a>
+        </div>
+    </section>
+
+    <section class="sponsors">
+        <h2>Special Thanks to These Sponsors!</h2>
+
+        <div class="sponsor-logos">
+            <img src="images/Stone-Arch-Bridge-Festival-Sponsor-Kool-108-FM-logo-450w.png"
+                 alt="Kool 108">
+
+            <img src="images/Stone-Arch-Bridge-Festival-Sponsor-Cities-97-FM-logo-450w.png"
+                 alt="Cities 97.1">
+
+            <img src="images/Stone-Arch-Bridge-Festival-Sponsor-Barrel-House-Mill-District-logo-450w.png"
+                 alt="Barrel House Mill District">
+        </div>
+    </section>
+
+    <div class="footer-info">
+
+        <div class="footer-column">
+            <p>Festival Business Office</p>
+            <p>Stone Arch Bridge Festival</p>
+            <p>950 Wayzata Blvd</p>
+            <p>Suite #104</p>
+            <p>Wayzata, MN 55391</p>
+            <p>Phone: 952-473-6422</p>
+        </div>
+
+        <div class="footer-column">
+            <p>General Festival Management</p>
+            <p>Sara Collins</p>
+            <p>email: stonearchbridgefestival@gmail.com</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        <p>
+            © COPYRIGHT STONE ARCH BRIDGE FESTIVAL - A Weekend of Art and Music
+            on the Minneapolis Riverfront - Site
+        </p>
+        <p>Powered by WP &amp; Smitty.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,2847 @@
+
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0 auto;
+    max-width: 1440px;
+    font-family: Arial, sans-serif;
+    color: black;
+    background-color: white;
+}
+
+h1, h2, h3, p, figure {
+    margin: 0;
+}
+
+h2 {
+    font-size: 48px;
+}
+
+p {
+    font-size: 24px;
+    line-height: 1.67;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo img {
+    width: 52.5%;
+    height: auto;
+}
+
+
+/* NAVIGATION */
+
+.navigation {
+    display: flex;
+    position: relative;
+    z-index: 10;
+}
+
+.nav-item {
+    width: 33.333%;
+    background-color: #66c4ea;
+    position: relative;
+}
+
+.nav-item:nth-child(2) {
+    background-color: #0587bc;
+}
+
+.nav-item > a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    min-height: 108px;
+    padding: 0 12%;
+    border: none;
+    background-color: transparent;
+    color: black;
+    font-family: Arial, sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nav-item:last-child > a {
+    justify-content: center;
+    text-align: center;
+    padding: 0 10px;
+}
+
+
+/* NAVIGATION ARROWS */
+
+.arrow {
+    width: 30px;
+    height: 30px;
+    border-right: 5px solid black;
+    border-bottom: 5px solid black;
+    transform: rotate(45deg);
+    margin-top: -15px;
+}
+
+
+/* DROPDOWN NAVIGATION */
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #66c4ea;
+}
+
+.dropdown a {
+    display: block;
+    padding: 16px 20px;
+    font-size: 24px;
+}
+
+.dropdown a:hover {
+    background-color: #0587bc;
+}
+
+.nav-item:hover .dropdown,
+.nav-item:focus-within .dropdown {
+    display: block;
+}
+
+
+/* HERO IMAGE */
+
+.hero {
+    height: 600px;
+    background-image: url("../images/36e08ec7437b162d1dfbc375094691cc.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-text {
+    padding: 15px;
+}
+
+.hero h1 {
+    font-size: 70px;
+    line-height: 1.2;
+    margin: 35px 0 20px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+
+/* DIRECTORY */
+
+.directory {
+    display: flex;
+}
+
+.directory a {
+    width: 20%;
+    min-height: 139px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    text-align: right;
+    padding: 15px 2%;
+    font-size: 24px;
+    line-height: 1.67;
+}
+
+.directory a:nth-child(1) {
+    background-color: #66c4ea;
+}
+
+.directory a:nth-child(2) {
+    background-color: #0587bc;
+}
+
+.directory a:nth-child(3) {
+    background-color: #66c4ea;
+}
+
+.directory a:nth-child(4) {
+    background-color: #0587bc;
+}
+
+.directory a:nth-child(5) {
+    background-color: #66c4ea;
+}
+
+
+/* FESTIVAL INTRODUCTION */
+
+.introduction {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 4.166%;
+    gap: 5%;
+}
+
+.intro-text {
+    width: 60%;
+    padding: 0 2%;
+    text-align: center;
+}
+
+.annual {
+    margin-bottom: 60px;
+}
+
+.intro-text h2 {
+    font-size: 40px;
+    line-height: 1.67;
+}
+
+.intro-text .event-dates {
+    margin-top: 0;
+}
+
+.intro-text h3 {
+    font-size: 32px;
+    line-height: 1.67;
+    margin-top: 48px;
+}
+
+.intro-text p {
+    line-height: 1.67;
+}
+
+.intro-text h3 + p,
+.intro-text p + p {
+    margin-top: 48px;
+}
+
+
+/* SUNSHINE ARTIST AWARD */
+
+.sunshine {
+    width: 34.5%;
+    min-height: 1156px;
+    padding: 82px 4%;
+    background-color: #fdd08c;
+    text-align: center;
+}
+
+.sunshine img {
+    width: 309px;
+    height: auto;
+    margin: 0 auto 50px;
+}
+
+.sunshine p {
+    max-width: 288px;
+    margin: auto;
+    font-size: 32px;
+    line-height: 1.66;
+}
+
+.sunshine p + p {
+    margin-top: 48px;
+}
+
+
+/* T-SHIRTS AND NEWS SECTION */
+
+.featured {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 50px 4.166%;
+    gap: 5%;
+    background-color: #66c4ea;
+}
+
+
+/* FESTIVAL T-SHIRTS */
+
+.shirts {
+    width: 46.36%;
+    text-align: center;
+}
+
+.shirts h2 {
+    font-size: 36px;
+    margin-bottom: 96px;
+}
+
+.shirt-image {
+    width: 100%;
+    border: 10px solid #0587bc;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: white;
+}
+
+.shirt-image img {
+    width: 100%;
+    height: auto;
+}
+
+
+/* NEWS IMAGES AND VIDEO LINKS */
+
+.news {
+    width: 41.36%;
+}
+
+.news h2 {
+    font-size: 32px;
+    margin-bottom: 43px;
+    text-align: center;
+}
+
+.news-item {
+    margin-bottom: 40px;
+}
+
+.news-item:last-child {
+    margin-bottom: 0;
+}
+
+.news-item a {
+    display: block;
+}
+
+.news-item img {
+    width: 100%;
+    height: auto;
+}
+
+.news-item a:hover img {
+    opacity: 0.8;
+}
+
+.news-item p {
+    font-size: 32px;
+    margin-top: 7px;
+    line-height: 1.5;
+}
+
+
+/* TAKE A LOOK GALLERY */
+
+.gallery {
+    text-align: center;
+    padding: 88px 0 110px;
+}
+
+.gallery p {
+    margin: 50px 20px 56px;
+}
+
+
+/* HORIZONTAL SCROLLING PHOTOS */
+
+.gallery-images {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+
+.gallery-images a {
+    width: 27.22%;
+    flex-shrink: 0;
+    height: 364px;
+}
+
+.gallery-images img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* NEWSLETTER */
+
+.newsletter {
+    background-color: #fdd08c;
+    text-align: center;
+    padding: 72px 30px 28px;
+}
+
+.newsletter h2 {
+    margin-bottom: 34px;
+}
+
+.signup {
+    display: block;
+    width: 434px;
+    max-width: 100%;
+    margin: 60px auto 0;
+    padding: 9px 43px;
+    font-size: 24px;
+    text-align: left;
+    background-color: #ffeed4;
+    border-radius: 16px;
+}
+
+
+/* FESTIVAL WALKTHROUGH */
+
+.walkthrough {
+    padding: 88px 4%;
+    text-align: center;
+}
+
+.walkthrough h2 {
+    font-size: 40px;
+}
+
+.walkthrough p {
+    margin: 32px 0 43px;
+}
+
+.walkthrough-image {
+    display: block;
+    width: 77%;
+    margin: auto;
+}
+
+.walkthrough-image img {
+    width: 100%;
+    height: auto;
+}
+
+.walkthrough-image:hover img {
+    opacity: 0.8;
+}
+
+
+/* SOCIAL MEDIA */
+
+.social {
+    background-color: #fdd08c;
+    padding: 43px 15px 60px;
+    text-align: center;
+}
+
+.social h2 {
+    font-size: 40px;
+    margin-bottom: 56px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+.social-icons a {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+
+/* FACEBOOK */
+
+.facebook {
+    font-family: Arial, sans-serif;
+    font-size: 65px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+
+/* YOUTUBE */
+
+.youtube {
+    width: 70px;
+    height: 48px;
+    background-color: black;
+    border-radius: 14px;
+}
+
+.play-button {
+    color: #fdd08c;
+    font-size: 30px;
+    line-height: 1;
+}
+
+
+/* INSTAGRAM */
+
+.instagram {
+    position: relative;
+}
+
+.camera-circle {
+    width: 60px;
+    height: 60px;
+    border: 6px solid black;
+    border-radius: 17px;
+    position: relative;
+}
+
+.camera-circle::before {
+    content: "";
+    width: 22px;
+    height: 22px;
+    border: 5px solid black;
+    border-radius: 50%;
+    position: absolute;
+    top: 13px;
+    left: 13px;
+}
+
+.camera-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: black;
+    position: absolute;
+    top: 16px;
+    right: 16px;
+}
+
+
+/* SPONSORS */
+
+.sponsors {
+    text-align: center;
+    padding: 104px 4.166% 88px;
+}
+
+.sponsor-logos {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 76px;
+}
+
+.sponsor-logos img {
+    width: 27.73%;
+    height: auto;
+}
+
+
+/* FOOTER */
+
+.footer-info {
+    display: flex;
+    background-color: #0587bc;
+    color: white;
+    padding: 18px 0;
+}
+
+.footer-column {
+    width: 50%;
+    padding: 20px 4.2%;
+}
+
+.footer-column:first-child {
+    border-right: 5px solid white;
+}
+
+.footer-info p {
+    font-size: 26px;
+    line-height: 1.65;
+    overflow-wrap: break-word;
+}
+
+.footer-info a {
+    color: white;
+}
+
+.copyright {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 28px 30px;
+}
+
+.copyright p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+
+/* SMALLER COMPUTER SCREENS */
+
+@media screen and (max-width: 1100px) {
+
+    h2 {
+        font-size: 36px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .nav-item > a {
+        min-height: 80px;
+        font-size: 22px;
+        padding: 0 8%;
+    }
+
+    .arrow {
+        width: 20px;
+        height: 20px;
+        border-width: 3px;
+    }
+
+    .dropdown a {
+        font-size: 18px;
+    }
+
+    .hero {
+        height: 420px;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .directory a {
+        min-height: 95px;
+        font-size: 18px;
+    }
+
+    .introduction {
+        padding: 65px 4%;
+    }
+
+    .intro-text h2 {
+        font-size: 28px;
+    }
+
+    .intro-text h3 {
+        font-size: 23px;
+    }
+
+    .sunshine {
+        min-height: 0;
+        padding: 50px 4%;
+    }
+
+    .sunshine p {
+        font-size: 22px;
+    }
+
+    .shirts h2,
+    .news h2,
+    .news-item p {
+        font-size: 25px;
+    }
+
+    .shirts h2 {
+        margin-bottom: 60px;
+    }
+
+    .gallery,
+    .sponsors,
+    .walkthrough {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    .gallery-images a {
+        height: 260px;
+    }
+
+    .footer-info p {
+        font-size: 20px;
+    }
+
+}
+
+
+/* MOBILE SCREENS */
+
+@media screen and (max-width: 700px) {
+
+    h2 {
+        font-size: 25px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .logo img {
+        width: 80%;
+    }
+
+    .nav-item > a {
+        min-height: 55px;
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .arrow {
+        width: 10px;
+        height: 10px;
+        border-width: 2px;
+        margin-top: -5px;
+    }
+
+    .dropdown a {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    .hero {
+        height: 250px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+        margin: 15px 0;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .directory a {
+        min-height: 60px;
+        padding: 5px;
+        font-size: 11px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .introduction,
+    .featured {
+        flex-direction: column;
+        padding: 40px 6%;
+    }
+
+    .intro-text,
+    .sunshine,
+    .shirts,
+    .news {
+        width: 100%;
+    }
+
+    .intro-text {
+        padding: 0;
+    }
+
+    .intro-text h2,
+    .walkthrough h2,
+    .social h2 {
+        font-size: 23px;
+    }
+
+    .intro-text h3 {
+        font-size: 19px;
+    }
+
+    .sunshine,
+    .news {
+        margin-top: 35px;
+    }
+
+    .sunshine {
+        padding: 30px;
+    }
+
+    .sunshine img {
+        width: 170px;
+        margin-bottom: 20px;
+    }
+
+    .sunshine p,
+    .news-item p {
+        font-size: 18px;
+    }
+
+    .shirts h2 {
+        margin-bottom: 30px;
+    }
+
+    .shirt-image {
+        max-width: 350px;
+        margin: auto;
+    }
+
+    .gallery,
+    .newsletter,
+    .walkthrough,
+    .social,
+    .sponsors {
+        padding: 40px 15px;
+    }
+
+    .gallery-images a {
+        width: 65%;
+        height: 210px;
+    }
+
+    .signup {
+        width: 90%;
+        font-size: 18px;
+        margin-top: 30px;
+    }
+
+    .walkthrough-image {
+        width: 100%;
+    }
+
+
+    /* MOBILE SOCIAL ICONS */
+
+    .social-icons {
+        gap: 30px;
+    }
+
+    .social-icons a {
+        width: 55px;
+        height: 55px;
+    }
+
+    .facebook {
+        font-size: 50px;
+    }
+
+    .youtube {
+        width: 55px;
+        height: 38px;
+        border-radius: 11px;
+    }
+
+    .play-button {
+        font-size: 24px;
+    }
+
+    .camera-circle {
+        width: 48px;
+        height: 48px;
+        border-width: 5px;
+        border-radius: 13px;
+    }
+
+    .camera-circle::before {
+        width: 17px;
+        height: 17px;
+        border-width: 4px;
+        top: 10px;
+        left: 10px;
+    }
+
+    .camera-dot {
+        width: 6px;
+        height: 6px;
+        top: 12px;
+        right: 12px;
+    }
+
+
+    .sponsor-logos {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .sponsor-logos img {
+        width: 70%;
+    }
+
+    .footer-info {
+        flex-direction: column;
+    }
+
+    .footer-column {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .footer-column:first-child {
+        border-right: none;
+        border-bottom: 2px solid white;
+    }
+
+    .footer-info p {
+        font-size: 16px;
+    }
+
+    .copyright p {
+        font-size: 12px;
+    }
+
+}
+
+
+/* ========================================
+   ADDITIONAL FESTIVAL PAGES
+======================================== */
+
+
+/* GENERAL PAGE LAYOUT */
+
+.page-content {
+    width: 100%;
+    min-height: 55vh;
+    padding: 4vw 7%;
+}
+
+.page-content > h1 {
+    text-align: center;
+    font-size: 44px;
+    margin: 10px 0 4vw;
+}
+
+.page-content h2 {
+    font-size: 30px;
+    margin: 2.5vw 0 1vw;
+}
+
+.page-content h3 {
+    font-size: 22px;
+    margin: 1.5vw 0 .7vw;
+}
+
+.page-content p,
+.page-content li {
+    font-size: 18px;
+    line-height: 1.65;
+}
+
+.page-content p {
+    margin: 1.2vw 0;
+}
+
+.center {
+    text-align: center;
+}
+
+
+/* FESTIVAL POLICIES */
+
+.policy-list {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.policy-list p {
+    padding: 18px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+
+/* CHARITABLE PARTNERS AND CONTACT */
+
+.partner-grid,
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin: 4vw auto;
+    max-width: 1100px;
+}
+
+.partner-grid > div,
+.contact-grid > div {
+    background-color: #66c4ea;
+    padding: 22px;
+    text-align: center;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.partner-grid > div:nth-child(even),
+.contact-grid > div:nth-child(even) {
+    background-color: #0587bc;
+}
+
+.partner-grid p,
+.contact-grid p {
+    margin: 5px 0;
+}
+
+
+/* FESTIVAL SPONSORS */
+
+.sponsor-groups {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.sponsor-groups h2 {
+    margin: 5vw 0 1vw;
+    padding: 18px;
+    background-color: #66c4ea;
+}
+
+.sponsor-groups img {
+    max-width: 220px;
+    max-height: 105px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto 10px;
+}
+
+
+/* TWO-COLUMN SECTIONS */
+
+.two-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5%;
+    align-items: start;
+    margin: 3vw 0;
+}
+
+.two-column img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.image-placeholder {
+    background-color: #eee;
+    min-height: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.about-artist {
+    margin-top: 5vw;
+}
+
+
+/* BUTTONS */
+
+.button {
+    display: inline-block;
+    padding: 12px 45px;
+    background-color: #66c4ea;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 18px;
+}
+
+.button:hover {
+    background-color: #0587bc;
+}
+
+
+/* MEDIA CONTACT */
+
+.contact-card {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 35px;
+    text-align: center;
+    background-color: #fdd08c;
+}
+
+
+/* FESTIVAL LOCATION */
+
+.callout {
+    background-color: #fdd08c;
+    padding: 25px;
+    text-align: center;
+}
+
+.callout a {
+    display: block;
+    margin: 18px 0;
+    font-weight: bold;
+}
+
+
+/* FESTIVAL MAP */
+
+.map-placeholder {
+    width: 100%;
+    min-height: 250px;
+    background-color: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 25px 0;
+}
+
+.map-placeholder img {
+    width: 100%;
+    max-height: 650px;
+    object-fit: contain;
+}
+
+
+/* ========================================
+   MUSIC SCHEDULE — FIGMA LAYOUT
+======================================== */
+
+.music-schedule-intro {
+    display: none;
+}
+
+.music-artist-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 35px;
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+/* LEFT SIDE — MUSIC SCHEDULE */
+
+.music-artist-grid section {
+    padding: 0;
+    background: transparent;
+}
+
+.music-artist-grid section h2 {
+    text-align: center;
+    margin: 0 0 20px;
+}
+
+.music-artist-grid section h3 {
+    margin: 20px 0 10px;
+}
+
+.music-artist-grid section p {
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+/* RIGHT SIDE — ARTIST PHOTOS */
+
+.music-artist-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 600 / 230;
+    object-fit: contain;
+    object-position: center;
+    margin-bottom: 12px;
+}
+
+/* TABLET */
+
+@media screen and (max-width: 900px) {
+    .music-artist-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .music-artist-grid img {
+        aspect-ratio: 600 / 230;
+    }
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 700px) {
+    .music-artist-grid {
+        grid-template-columns: 1fr;
+        width: 90%;
+    }
+
+    .music-artist-grid img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 600 / 230;
+        object-fit: contain;
+    }
+}
+
+/* ADDITIONAL PAGE IMAGES */
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.photo-grid img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+
+/* MOBILE RESPONSIVE STYLING */
+
+@media screen and (max-width: 700px) {
+
+    .page-content {
+        padding: 30px 6%;
+    }
+
+    .page-content > h1 {
+        font-size: 30px;
+    }
+
+    .page-content h2 {
+        font-size: 23px;
+    }
+
+    .page-content p,
+    .page-content li {
+        font-size: 16px;
+    }
+
+    .partner-grid,
+    .contact-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .two-column,
+    .schedule-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .photo-grid img {
+        height: 180px;
+    }
+
+}
+
+
+/* ========================================
+   HOMEPAGE STYLE PROTECTION
+   Preserve the original homepage layout
+======================================== */
+
+body > header.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body > header.logo img {
+    width: 52.5%;
+    height: auto;
+}
+
+body > nav.navigation {
+    display: flex;
+    position: relative;
+    z-index: 10;
+}
+
+body > section.hero {
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+}
+
+body > section.directory {
+    display: flex;
+}
+
+body > section.introduction {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+body > section.featured {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+body > section.gallery {
+    display: block;
+    text-align: center;
+}
+
+body > section.gallery .gallery-images {
+    display: flex;
+    overflow-x: auto;
+}
+
+body > section.social .social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body > section.sponsors .sponsor-logos {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+body > footer .footer-info {
+    display: flex;
+}
+
+body > footer .footer-column {
+    width: 50%;
+}
+
+
+/* KEEP THE ORIGINAL MOBILE HOMEPAGE LAYOUT */
+
+@media screen and (max-width: 700px) {
+
+    body > section.introduction,
+    body > section.featured {
+        flex-direction: column;
+    }
+
+    body > section.introduction .intro-text,
+    body > section.introduction .sunshine,
+    body > section.featured .shirts,
+    body > section.featured .news {
+        width: 100%;
+    }
+
+    body > footer .footer-info {
+        flex-direction: column;
+    }
+
+    body > footer .footer-column {
+        width: 100%;
+    }
+
+}
+
+
+/* CHARITABLE PARTNERS PAGE */
+
+#charities {
+    width: 100%;
+    min-height: 70vh;
+    background-color: #fff;
+    padding-bottom: 7vw;
+}
+
+#charities .page-title {
+    text-align: center;
+    margin-bottom: 5vw;
+}
+
+#charities .center-intro {
+    text-align: center;
+    padding: 2vw 5% 3vw;
+}
+
+#charities .center-intro h2 {
+    font-size: 3vw;
+    margin-bottom: 1.5vw;
+}
+
+#charities .center-intro p {
+    font-size: 1.6vw;
+    margin-bottom: 3vw;
+}
+
+#charities .center-intro h3 {
+    font-size: 2vw;
+}
+
+#charities .logo-grid {
+    width: 82%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 5%;
+    row-gap: 5vw;
+    align-items: center;
+    justify-items: center;
+}
+
+#charities .logo-grid article {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#charities .logo-grid img {
+    width: 100%;
+    max-width: 260px;
+    height: 150px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 1.5vw;
+}
+
+#charities .logo-grid h3 {
+    font-size: 1.5vw;
+    line-height: 1.3;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+
+    #charities .center-intro h2 {
+        font-size: 6vw;
+    }
+
+    #charities .center-intro p {
+        font-size: 3.5vw;
+    }
+
+    #charities .center-intro h3 {
+        font-size: 4.5vw;
+    }
+
+    #charities .logo-grid {
+        width: 90%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8vw 4%;
+    }
+
+    #charities .logo-grid img {
+        height: 110px;
+        margin-bottom: 3vw;
+    }
+
+    #charities .logo-grid h3 {
+        font-size: 3vw;
+    }
+
+}
+
+
+/* CENTER THE STONE ARCH BRIDGE IMAGE ON ALL OTHER PAGES */
+
+.page:not(#home) .hero {
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+/* KEEP THE HOMEPAGE IMAGE POSITIONING UNCHANGED */
+
+#home .hero {
+    background-position: 8% 52%;
+    background-size: 135% auto;
+}
+
+/* CHARITABLE PARTNERS INTRO SPACING */
+#charities .page-title {
+    margin-bottom: 20px;
+}
+
+#charities .center-intro {
+    margin-top: 0;
+    margin-bottom: 65px;
+    padding-bottom: 20px;
+}
+
+/* =========================================
+   FIGMA PAGE LAYOUT CORRECTIONS
+   Append to the bottom of css/style.css
+========================================= */
+
+
+/* SHARED PAGE WIDTH AND ALIGNMENT */
+
+.page-content {
+    width: 100%;
+    min-height: 55vh;
+    padding: 0 0 55px;
+    margin: 0 auto;
+}
+
+.page-content > h1 {
+    width: 100%;
+    margin: 0 0 35px;
+    padding: 17px 3.5%;
+    background-color: #fdd08c;
+    text-align: left;
+    font-size: 38px;
+    line-height: 1.25;
+}
+
+.page-content > h2,
+.page-heading h2 {
+    text-align: center;
+}
+
+.page-content p {
+    margin: 0 0 22px;
+    font-size: 18px;
+    line-height: 1.55;
+}
+
+.page-content h2 {
+    margin: 35px 0 20px;
+    font-size: 30px;
+    line-height: 1.3;
+}
+
+.page-content h3 {
+    margin: 22px 0 12px;
+    font-size: 22px;
+    line-height: 1.35;
+}
+
+.page-content img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* SHARED PAGE TITLE */
+
+.page-heading {
+    width: 100%;
+    padding: 17px 3.5%;
+    margin: 0 0 35px;
+    background-color: #fdd08c;
+    text-align: left;
+}
+
+.page-heading h1 {
+    font-size: 38px;
+    line-height: 1.25;
+}
+
+.page-heading p {
+    margin: 12px auto 0;
+    max-width: 1000px;
+    text-align: center;
+}
+
+
+/* CENTERED CONTENT AREAS */
+
+.center,
+.center-content,
+.poster-intro,
+.location-intro,
+.art-action-intro,
+.music-schedule-intro,
+.volunteer-content,
+.contact-content {
+    text-align: center;
+}
+
+.poster-intro,
+.location-intro,
+.art-action-intro,
+.music-schedule-intro,
+.volunteer-content,
+.contact-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 5%;
+}
+
+.poster-intro p,
+.location-intro p,
+.art-action-intro p,
+.music-schedule-intro p,
+.volunteer-content p,
+.contact-content p {
+    max-width: 950px;
+    margin: 0 auto 22px;
+}
+
+
+/* STANDARD TWO-COLUMN CONTENT */
+
+.two-column,
+.artist-about,
+.parking-layout,
+.glance-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    width: 100%;
+    padding: 45px 7%;
+}
+
+.two-column > *,
+.artist-about > *,
+.parking-layout > *,
+.glance-feature > * {
+    min-width: 0;
+}
+
+.two-column img,
+.artist-about img,
+.parking-layout img,
+.glance-feature img {
+    width: 100%;
+    height: auto;
+    margin: auto;
+    object-fit: contain;
+}
+
+
+/* SPONSOR PAGE */
+
+.sponsor-page-section {
+    width: 100%;
+    padding: 40px 5%;
+    text-align: center;
+}
+
+.sponsor-page-section h2 {
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.sponsor-page-section p {
+    max-width: 950px;
+    margin: 0 auto 20px;
+}
+
+.sponsor-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    justify-items: center;
+    gap: 45px;
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.sponsor-grid img {
+    width: 100%;
+    max-width: 250px;
+    max-height: 150px;
+    margin: auto;
+    object-fit: contain;
+}
+
+.one-sponsor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.two-sponsors {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-items: center;
+    align-items: center;
+    gap: 45px;
+    max-width: 750px;
+    margin: 35px auto;
+}
+
+.four-sponsors {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    justify-items: center;
+    align-items: center;
+    gap: 30px;
+    width: 95%;
+    margin: 35px auto;
+}
+
+
+/* POSTER ARTIST */
+
+.poster-hero {
+    width: 100%;
+    padding: 35px 5%;
+    text-align: center;
+}
+
+.poster-hero img {
+    width: 100%;
+    max-width: 650px;
+    max-height: 750px;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+.artist-about {
+    background-color: #66c4ea;
+}
+
+.artist-about p {
+    margin-bottom: 20px;
+}
+
+
+/* VOLUNTEER */
+
+.volunteer-content {
+    max-width: 1050px;
+}
+
+.volunteer-content img {
+    width: 100%;
+    max-height: 500px;
+    margin: 30px auto;
+    object-fit: contain;
+}
+
+.blue-button {
+    display: inline-block;
+    margin: 25px auto;
+    padding: 13px 35px;
+    background-color: #0587bc;
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.blue-button:hover {
+    background-color: #66c4ea;
+    color: black;
+}
+
+
+/* MEDIA INFORMATION */
+
+.media-contact {
+    width: 85%;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: #fdd08c;
+    text-align: center;
+}
+
+.media-contact p {
+    margin-bottom: 18px;
+}
+
+.media-photo-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.media-photo-strip img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+
+/* FESTIVAL LOCATION */
+
+.location-intro {
+    max-width: 1100px;
+}
+
+.location-map-image {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.location-map-image img {
+    width: 100%;
+    margin: auto;
+}
+
+.parking-layout {
+    background-color: #66c4ea;
+}
+
+.parking-information {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 7%;
+}
+
+.park-mobile-card {
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #fdd08c;
+}
+
+.location-more-info {
+    padding: 40px 7%;
+    text-align: center;
+}
+
+.location-more-info p {
+    max-width: 950px;
+    margin: 0 auto 20px;
+}
+
+
+/* ART IN ACTION */
+
+.art-action-intro {
+    max-width: 1100px;
+}
+
+.art-partners-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 30px;
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.art-partner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    text-align: center;
+    background-color: #66c4ea;
+}
+
+.art-partner:nth-child(even) {
+    background-color: #0587bc;
+}
+
+.art-partner img {
+    width: 100%;
+    max-width: 230px;
+    height: 150px;
+    margin: 0 auto 20px;
+    object-fit: contain;
+}
+
+.art-partner p {
+    margin: 0;
+}
+
+
+/* FESTIVAL MAP */
+
+.festival-map-content {
+    width: 90%;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.festival-map-content h2 {
+    text-align: center;
+}
+
+.festival-map-content p {
+    max-width: 950px;
+    margin: 0 auto 22px;
+}
+
+.festival-map-content img {
+    width: 100%;
+    height: auto;
+    margin: 30px auto;
+}
+
+.map-video-link {
+    display: inline-block;
+    margin: 25px auto;
+    padding: 14px 30px;
+    background-color: #66c4ea;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* MUSIC SCHEDULE */
+
+.music-schedule-intro {
+    max-width: 1100px;
+}
+
+.music-artist-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 30px;
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.music-artist-grid section {
+    padding: 28px;
+    background-color: #66c4ea;
+}
+
+.music-artist-grid section:nth-child(4n),
+.music-artist-grid section:nth-child(4n + 1) {
+    background-color: #0587bc;
+}
+
+.music-artist-grid h2,
+.music-artist-grid h3 {
+    text-align: center;
+}
+
+.music-artist-grid h2 {
+    margin: 0 0 22px;
+}
+
+.music-artist-grid h3 {
+    margin: 20px 0 10px;
+}
+
+.music-artist-grid p {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+
+/* FESTIVAL AT A GLANCE */
+
+.glance-hero {
+    width: 100%;
+    padding: 40px 7%;
+    background-color: #66c4ea;
+    text-align: center;
+}
+
+.glance-hero h2 {
+    margin: 0 auto 20px;
+}
+
+.glance-hero p {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.glance-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 30px 5%;
+}
+
+.glance-links a {
+    padding: 13px 22px;
+    background-color: #0587bc;
+    text-align: center;
+    font-weight: bold;
+}
+
+.glance-details {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+.glance-description {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.sunshine-card {
+    padding: 30px;
+    background-color: #fdd08c;
+    text-align: center;
+}
+
+.glance-feature {
+    text-align: center;
+}
+
+.glance-feature h2 {
+    text-align: center;
+}
+
+.glance-press {
+    padding: 40px 7%;
+    background-color: #66c4ea;
+    text-align: center;
+}
+
+.glance-press p {
+    max-width: 950px;
+    margin: 0 auto 20px;
+}
+
+.glance-walkthrough {
+    padding: 40px 7%;
+    text-align: center;
+}
+
+.glance-walkthrough h2,
+.glance-walkthrough p {
+    text-align: center;
+}
+
+.glance-walkthrough img {
+    display: block;
+    width: 85%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+
+/* CONTACT */
+
+.contact-content {
+    max-width: 1000px;
+}
+
+.contact-content h2 {
+    margin: 0 auto 25px;
+}
+
+.contact-content p {
+    margin: 0 auto 18px;
+}
+
+.contact-content a {
+    font-weight: bold;
+}
+
+
+/* SHARED SECTION SPACING */
+
+.page-content section {
+    margin-bottom: 35px;
+}
+
+.page-content section:last-child {
+    margin-bottom: 0;
+}
+
+.page-content ul,
+.page-content ol {
+    max-width: 950px;
+    margin: 15px auto 25px;
+    padding-left: 25px;
+}
+
+.page-content li {
+    margin-bottom: 12px;
+    line-height: 1.55;
+}
+
+
+/* RESPONSIVE TABLET LAYOUT */
+
+@media screen and (max-width: 900px) {
+
+    .page-content > h1,
+    .page-heading h1 {
+        font-size: 32px;
+    }
+
+    .sponsor-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .four-sponsors {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .art-partners-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .music-artist-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* RESPONSIVE MOBILE LAYOUT */
+
+@media screen and (max-width: 700px) {
+
+    .page-content {
+        padding-bottom: 30px;
+    }
+
+    .page-content > h1,
+    .page-heading {
+        padding: 14px 5%;
+        margin-bottom: 25px;
+    }
+
+    .page-content > h1,
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .page-content h2 {
+        font-size: 23px;
+        margin: 25px 0 15px;
+    }
+
+    .page-content h3 {
+        font-size: 19px;
+    }
+
+    .page-content p,
+    .page-content li {
+        font-size: 16px;
+        line-height: 1.55;
+    }
+
+    .poster-intro,
+    .location-intro,
+    .art-action-intro,
+    .music-schedule-intro,
+    .volunteer-content,
+    .contact-content {
+        padding: 25px 6%;
+    }
+
+    .two-column,
+    .artist-about,
+    .parking-layout,
+    .glance-feature {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 30px 6%;
+    }
+
+    .sponsor-grid,
+    .two-sponsors,
+    .four-sponsors {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+        width: 95%;
+    }
+
+    .art-partners-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        width: 92%;
+    }
+
+    .art-partner {
+        padding: 15px;
+    }
+
+    .art-partner img {
+        height: 110px;
+    }
+
+    .media-photo-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 92%;
+    }
+
+    .media-photo-strip img {
+        height: 150px;
+    }
+
+    .media-contact {
+        width: 90%;
+        padding: 25px 15px;
+    }
+
+    .festival-map-content {
+        width: 92%;
+    }
+
+    .glance-links {
+        gap: 10px;
+        padding: 20px 10px;
+    }
+
+    .glance-links a {
+        padding: 11px 14px;
+        font-size: 14px;
+    }
+
+    .glance-details {
+        width: 90%;
+        padding: 25px 0;
+    }
+
+    .glance-walkthrough img {
+        width: 100%;
+    }
+}
+
+
+/* SMALL MOBILE SCREENS */
+
+@media screen and (max-width: 450px) {
+
+    .page-content > h1,
+    .page-heading h1 {
+        font-size: 24px;
+    }
+
+    .sponsor-grid,
+    .two-sponsors,
+    .four-sponsors,
+    .art-partners-grid,
+    .media-photo-strip {
+        grid-template-columns: 1fr;
+    }
+
+    .sponsor-grid img {
+        max-width: 220px;
+    }
+
+    .blue-button,
+    .map-video-link {
+        display: block;
+        width: fit-content;
+        max-width: 100%;
+        margin: 20px auto;
+        text-align: center;
+    }
+}
+
+
+/* ========================================
+   SOCIAL MEDIA ICON FIX
+======================================== */
+
+.social {
+    width: 100%;
+    background-color: #fdcf8c;
+    text-align: center;
+    padding: 3vw 0 4.3vw;
+}
+
+.social h2 {
+    font-size: 2.8vw;
+    margin-bottom: 3vw;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5vw;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    color: black;
+    text-decoration: none;
+}
+
+.social-icon svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    fill: currentColor;
+}
+
+.social-icon:nth-child(3) svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+}
+
+.social-icon .instagram-dot {
+    fill: currentColor;
+    stroke: none;
+}
+
+.social-icon:hover {
+    opacity: 0.65;
+}
+
+@media screen and (max-width: 700px) {
+    .social {
+        padding: 30px 4%;
+    }
+
+    .social h2 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    .social-icons {
+        gap: 30px;
+    }
+
+    .social-icon {
+        width: 48px;
+        height: 48px;
+    }
+}
+/* POSTER ARTIST PAGE TITLE */
+.poster-artist-page > .page-title {
+    display: block;
+    width: 100%;
+    margin: 0 0 35px;
+    padding: 17px 3.5%;
+    background-color: #fdd08c;
+    color: #000;
+    text-align: left;
+    font-size: 38px;
+    line-height: 1.25;
+    font-weight: 700;
+}
+
+/* FESTIVAL AT A GLANCE — HEADER AND TITLE FIX */
+
+.glance-page .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 0;
+    background: #ffffff;
+}
+
+.glance-page .logo img {
+    width: 490px;
+    max-width: 58%;
+    height: auto;
+}
+
+.glance-page .navigation {
+    display: flex;
+    width: 100%;
+    position: relative;
+    z-index: 20;
+}
+
+.glance-page .nav-item {
+    width: 33.333%;
+    min-width: 0;
+    position: relative;
+    background: #65c4e5;
+}
+
+.glance-page .nav-item:nth-child(2) {
+    background: #0788ba;
+}
+
+.glance-page .nav-item > a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    min-height: 48px;
+    padding: 10px 12px;
+    color: #000000;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+}
+
+.glance-page .dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #65c4e5;
+    z-index: 30;
+}
+
+.glance-page .dropdown a {
+    display: block;
+    padding: 11px 14px;
+    color: #000000;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.glance-page .nav-item:hover .dropdown,
+.glance-page .nav-item:focus-within .dropdown {
+    display: block;
+}
+
+.glance-page .glance-title {
+    width: 100%;
+    background: #ffd18e;
+    padding: 13px 3%;
+    text-align: left;
+}
+
+.glance-page .glance-title h1 {
+    margin: 0;
+    font-size: 30px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    .glance-page .logo img {
+        max-width: 80%;
+    }
+
+    .glance-page .navigation {
+        flex-direction: column;
+    }
+
+    .glance-page .nav-item {
+        width: 100%;
+    }
+
+    .glance-page .dropdown {
+        position: static;
+    }
+
+    .glance-page .glance-title {
+        padding: 12px 5%;
+    }
+
+    .glance-page .glance-title h1 {
+        font-size: 23px;
+    }
+}
+
+/* FESTIVAL AT A GLANCE - SIZING CORRECTIONS */
+
+html,
+body {
+    width: 100%;
+    max-width: none !important;
+    margin: 0;
+    padding: 0;
+}
+
+.glance-page {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+/* Keep the title and colored sections full width */
+.glance-title,
+.glance-section,
+.glance-wide-photo,
+.glance-footer,
+.glance-copyright {
+    width: 100%;
+    max-width: none;
+}
+
+/* Give the section content more room */
+.glance-inner {
+    width: 90%;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Enlarge and spread out the dates and map */
+.glance-dates {
+    width: 90%;
+    max-width: 1400px;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 60px;
+    padding: 45px 0;
+    margin: 0 auto;
+}
+
+.glance-date-copy h2 {
+    font-size: 24px;
+}
+
+.glance-date-copy p {
+    font-size: 21px;
+    line-height: 1.5;
+}
+
+.glance-map {
+    width: 100%;
+}
+
+.glance-map img {
+    width: 100%;
+    max-height: 280px;
+    object-fit: contain;
+}
+
+/* Increase the size of the section text */
+.glance-section h2 {
+    font-size: clamp(26px, 2.5vw, 36px);
+}
+
+.glance-section h3 {
+    font-size: 21px;
+}
+
+.glance-section p,
+.glance-section li {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Give the recognition section more space */
+.glance-columns {
+    gap: 55px;
+}
+
+.glance-photo {
+    width: 100%;
+    height: auto;
+    max-width: 440px;
+    margin: 0 auto;
+}
+
+/* Keep the layout responsive */
+@media (max-width: 700px) {
+    .glance-inner,
+    .glance-dates {
+        width: 90%;
+    }
+
+    .glance-dates {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .glance-columns {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+/* FESTIVAL AT A GLANCE HEADER */
+
+.glance-page .logo {
+    width: 100%;
+    height: 135px;
+    min-height: 135px;
+    padding: 8px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+.glance-page .logo img {
+    width: 320px;
+    max-width: 90%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* MAIN NAVIGATION BAR */
+
+.glance-page .navigation {
+    width: 100%;
+    height: 58px;
+    min-height: 58px;
+    display: flex;
+    align-items: stretch;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.glance-page .nav-item {
+    width: 33.3333%;
+    height: 58px;
+    min-height: 58px;
+}
+
+.glance-page .nav-item > a {
+    width: 100%;
+    height: 58px;
+    min-height: 58px;
+    padding: 0 12%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1;
+    text-transform: none;
+    text-decoration: none;
+    color: #000000;
+}
+
+.glance-page .nav-item:last-child > a {
+    justify-content: center;
+    padding: 0 10px;
+    text-align: center;
+}
+
+/* DROPDOWN ARROWS */
+
+.glance-page .arrow {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    border-right: 2px solid #000000;
+    border-bottom: 2px solid #000000;
+    transform: rotate(45deg);
+    margin-top: -7px;
+}
+
+/* DROPDOWN MENUS */
+
+.glance-page .dropdown {
+    width: 100%;
+    top: 100%;
+    left: 0;
+    z-index: 100;
+}
+
+.glance-page .dropdown a {
+    display: block;
+    padding: 11px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4;
+    text-transform: none;
+}
+
+/* SMALL SCREENS */
+
+@media (max-width: 700px) {
+    .glance-page .logo {
+        height: 110px;
+        min-height: 110px;
+    }
+
+    .glance-page .logo img {
+        width: 250px;
+    }
+
+    .glance-page .navigation,
+    .glance-page .nav-item {
+        height: 50px;
+        min-height: 50px;
+    }
+
+    .glance-page .nav-item > a {
+        height: 50px;
+        min-height: 50px;
+        padding: 0 5px;
+        gap: 8px;
+        font-size: 13px;
+    }
+
+    .glance-page .arrow {
+        width: 9px;
+        height: 9px;
+        border-width: 1.5px;
+        margin-top: -4px;
+    }
+}
+
+/* FESTIVAL AT A GLANCE */
+
+#glance {
+    width: 100%;
+    background-color: #ffffff;
+}
+
+#glance .page-title {
+    width: 100%;
+    margin: 0;
+    padding: 1.5vw 4.2%;
+    background-color: #fdcf8c;
+    font-size: 3.4vw;
+    font-weight: bold;
+}
+
+.glance-hero {
+    width: 100%;
+    padding: 5vw 4.2%;
+    background-color: #66c3e9;
+    text-align: center;
+}
+
+.glance-hero h2 {
+    font-size: 3.4vw;
+    margin-bottom: 2vw;
+}
+
+.glance-hero h3 {
+    font-size: 2.2vw;
+    line-height: 1.65;
+}
+
+.glance-content {
+    width: 100%;
+}
+
+.glance-content section {
+    width: 100%;
+    padding: 4vw 8%;
+    background-color: #ffffff;
+}
+
+.glance-content section:nth-child(even) {
+    background-color: #66c3e9;
+}
+
+.glance-content h2 {
+    font-size: 2.8vw;
+    margin-bottom: 1.5vw;
+}
+
+.glance-content p {
+    font-size: 1.7vw;
+    line-height: 1.65;
+    margin-bottom: 1.2vw;
+}
+
+.glance-content .text-button {
+    display: inline-block;
+    margin-top: 1vw;
+    font-size: 1.7vw;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 700px) {
+    #glance .page-title {
+        padding: 18px 6%;
+        font-size: 25px;
+    }
+
+    .glance-hero {
+        padding: 35px 6%;
+    }
+
+    .glance-hero h2 {
+        font-size: 25px;
+        margin-bottom: 15px;
+    }
+
+    .glance-hero h3 {
+        font-size: 17px;
+    }
+
+    .glance-content section {
+        padding: 30px 6%;
+    }
+
+    .glance-content h2 {
+        font-size: 23px;
+        margin-bottom: 12px;
+    }
+
+    .glance-content p,
+    .glance-content .text-button {
+        font-size: 16px;
+    }
+}
+/* FIX: Keep navigation above the page title */
+.glance-header {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+.glance-logo-area {
+    position: relative;
+    display: flex;
+    width: 100%;
+}
+
+.glance-nav {
+    position: relative !important;
+    display: flex;
+    width: 100%;
+    height: auto;
+    min-height: 48px;
+    clear: both;
+    transform: none;
+    margin: 0;
+    z-index: 2;
+}
+
+.glance-title {
+    position: relative !important;
+    display: block;
+    width: 100%;
+    clear: both;
+    margin: 0;
+    transform: none;
+    z-index: 1;
+}
+
+/* INTERIOR PAGE HEADER LOGO */
+
+header.logo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 auto;
+}
+
+header.logo a {
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+header.logo img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
